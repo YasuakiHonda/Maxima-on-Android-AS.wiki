@@ -1,6 +1,6 @@
 Welcome to the Maxima-on-Android-AS wiki!
 
-I want to share my plan on MoA.
+I want to share my plan on MoA as of April 9, 2017.
 
 * add function to copy output formula so that it can be reused.
 
