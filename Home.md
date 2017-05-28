@@ -1,10 +1,12 @@
 Welcome to the Maxima-on-Android-AS wiki!
 
-I want to share my plan on MoA as of April 9, 2017.
+I want to share my plan on MoA as of May 28, 2017.
 
-* add function to copy output formula so that it can be reused.
-
-* add function for auto completion of maxima commands / variables -> **committed**
+* merge script file loading pull request -> **merged**
 
 * add maxima keyboard based on Std Math Keyboard layout
+
+* Update Maxima to 5.40.0 (if it is released)
+
+* Next release Summer vacation
 
